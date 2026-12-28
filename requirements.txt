@@ -1,0 +1,17 @@
+# STRID-F1 - Python >= 3.10 (tested with 3.13; 3.11/3.12 recommended on macOS)
+
+# --- core: data, models, simulation ---
+numpy>=1.26,<2.3
+pandas>=2.1
+scikit-learn==1.6.1        # pinned: the saved Random Forest pickles were written with 1.6.1
+joblib>=1.3
+
+# --- desktop simulator UI ---
+arcade==3.3.3              # Python Arcade (pulls in pyglet, pillow)
+
+# --- original Streamlit dashboards (app/app.py, app/model_performance.py) ---
+streamlit
+plotly
+
+# --- tests ---
+pytest

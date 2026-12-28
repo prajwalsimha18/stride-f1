@@ -1,0 +1,4 @@
+# Live Race mode - OPTIONAL extras (the core requirements.txt is unchanged).
+# REST polling, recordings and DEMO feeds use only the Python standard library.
+# MQTT streaming from OpenF1 (paid account) additionally needs:
+paho-mqtt>=2.0
